@@ -6,7 +6,7 @@ Questions about sales, reservations and occupancy, asked in plain language from 
 
 ## The problem
 
-Mandala Group's operating data lives in four systems that were never designed to talk to each other: the ticketing platform, the point-of-sale back office, the reservations platform and a content catalog of venues and products. Answering "how did Saturday go in Madrid?" meant opening several admin panels, knowing which one is authoritative for what, and reconciling them by hand.
+A hospitality group's operating data (nightlife venues in Mexico and Madrid) lives in four systems that were never designed to talk to each other: the ticketing platform, the point-of-sale back office, the reservations platform and a content catalog of venues and products. Answering "how did Saturday go in Madrid?" meant opening several admin panels, knowing which one is authoritative for what, and reconciling them by hand.
 
 MCP lets LLM clients call tools directly. The idea was to put one server in front of the four systems and let people ask from the chat app they already use.
 

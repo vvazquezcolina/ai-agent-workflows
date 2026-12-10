@@ -6,7 +6,7 @@ Cost engineering on a Vercel team of about 50 projects. The two spikes looked th
 
 ## The problem
 
-Mandala Group runs about 50 projects in one Vercel team. Many of them are static sites migrated out of Framer and WordPress exports. Vercel bills **Fast Data Transfer** (egress from the edge to the client) per GB above what the plan includes.
+The group runs about 50 projects in one Vercel team. Many of them are static sites migrated out of Framer and WordPress exports. Vercel bills **Fast Data Transfer** (egress from the edge to the client) per GB above what the plan includes.
 
 - **May 16–18, 2026.** Six projects spiked on the same days, and one static site pulled **~1 TB in 48 hours**.
 - **August 13, 2026.** Team-wide egress jumped from **~15 GB/day to 45–70 GB/day**. The billing cycle closed at **~1.03 TB**, against the **1 TB** the plan includes.

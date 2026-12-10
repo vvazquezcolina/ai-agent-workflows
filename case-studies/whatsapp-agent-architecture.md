@@ -126,7 +126,7 @@ This is a small detail that took an incident to discover. Documenting subtle mod
 
 ## What this proves
 
-This is the kind of system Pricepoint — and any AI-native SaaS — wants to ship: **production AI in customer-facing systems, with a clear model for human gating, observable, dual-mode for safety, and built under a workflow where most of the implementation work was agent-executed.**
+This is the kind of system any AI-native product team wants to ship: **production AI in customer-facing systems, with a clear model for human gating, observable, dual-mode for safety, and built under a workflow where most of the implementation work was agent-executed.**
 
 It's also the kind of system that exposes the limits of agent autonomy. The mode toggle, the SQLite-vs-Postgres call, the bridge-vs-bot decoupling — these are human architectural decisions. Agents implemented all of them. Agents proposed none of them.
 
