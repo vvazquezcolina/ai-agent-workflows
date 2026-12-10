@@ -32,7 +32,7 @@ It is the system I use daily to maintain a 40+ repository portfolio as a single 
 | `skills/` | Sanitized Claude Code skill definitions: `simplify`, `prd`, `claude-api`, etc. | Agents have a written contract for what good looks like — no ambient guesswork. |
 | `workflows/` | Multi-agent patterns (planner → generator → evaluator), guardrails, decision trees | The shape of *how* tasks get executed, not just which model writes them. |
 | `standards/` | Code quality, testing, observability, release safety | Output multiplies; quality has to multiply with it. |
-| `case-studies/` | NSNB Vercel bypass, the 40-repos-one-engineer math, WhatsApp agent architecture | Concrete evidence the workflow ships production software. |
+| `case-studies/` | NSNB Vercel bypass, the 40-repos-one-engineer math, WhatsApp agent architecture, role-scoped MCP server, Instagram feed build-vs-buy, bandwidth cost diagnosis | Concrete evidence the workflow ships production software. |
 
 ---
 
@@ -43,6 +43,9 @@ It is the system I use daily to maintain a 40+ repository portfolio as a single 
 - **+92 % annual online-sales lift** from a platform rebuild executed under this workflow
 - **Eight brand sites** in a Turborepo monorepo, deployed via GitHub Actions (with a [Vercel team-block bypass](./case-studies/mandala-monorepo-nsnb-bypass.md) we engineered around)
 - **Production AI WhatsApp agent + CRM** running across all venues, dual-mode (auto / draft), [architecture documented here](./case-studies/whatsapp-agent-architecture.md)
+- **Role-scoped MCP server** over four production business systems: 21 read-only tools at launch, used from Claude, ChatGPT and an internal agent that acts on behalf of the person asking ([case study](./case-studies/role-scoped-mcp-server.md))
+- **Instagram feeds on 12 brand sites** (24 accounts) for **$0 in licenses**, against US$140–720/year quoted for widgets ([case study](./case-studies/instagram-feed-build-vs-buy.md))
+- **Two bandwidth spikes, opposite diagnoses** (crawlers vs. paid campaign traffic) on a ~50-project Vercel team ([case study](./case-studies/bandwidth-spikes-two-diagnoses.md))
 
 ---
 
@@ -50,7 +53,7 @@ It is the system I use daily to maintain a 40+ repository portfolio as a single 
 
 This repo is a **living document of an opinionated setup, not a framework**. It changes as my workflow does. Everything here is content I run on real production code today.
 
-If you're a recruiter or engineering leader landing here from my CV: the most useful 5-minute read is probably [`HOW-I-WORK.md`](./HOW-I-WORK.md) followed by a single case study like [`case-studies/40-repos-one-engineer.md`](./case-studies/40-repos-one-engineer.md).
+If you're a recruiter or engineering leader landing here from my CV: the most useful 5-minute read is probably [`HOW-I-WORK.md`](./HOW-I-WORK.md) followed by a single case study like [`case-studies/40-repos-one-engineer.md`](./case-studies/40-repos-one-engineer.md), or, for production AI integration, [`case-studies/role-scoped-mcp-server.md`](./case-studies/role-scoped-mcp-server.md).
 
 ---
 
